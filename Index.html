@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Index</title>
+<style>
+/* ------------------- ESTILO GERAL ------------------- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: white;
+}
+.hidden { display: none; }
+button { cursor: pointer; transition: 0.3s; }
+button:hover { opacity: 0.8; }
+
+/* ------------------- LOGIN ------------------- */
+.auth-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.auth-page input, .auth-page button {
+    margin: 5px; padding: 12px;
+    width: 90%; max-width: 320px;
+    border-radius: 10px; border: none; font-size: 18px;
+}
+.auth-page button {
+    background: #3498db; color: white; font-weight: bold;
+}
+
+/* ------------------- HOME ------------------- */
+.home-page {
+    display: none; flex-direction: column; height: 100vh;
+}
+header {
+    background: #1b233a; text-align: center;
+    padding: 10px; font-size: 26px;
+    font-weight: bold; border-bottom: 1px solid #3498db;
+}
+.search-bar {
+    display: flex; justify-content: center;
+    background: #1b233a; padding: 10px;
+}
+.search-bar input {
+    width: 90%; max-width: 400px;
+    padding: 10px; border-radius: 10px;
+    border: 1px solid #3498db; background: #0b1220;
+    color: white;
+}
+
+/* ------------------- FEED ------------------- */
+.feed {
+    flex: 1; padding: 10px; overflow-y: auto;
+}
+.post {
+    background: #1b233a;
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.post-header { display: flex; align-items: center; }
+.post-header img {
+    width: 50px; height: 50px; border-radius: 50%;
+    border: 2px solid #3498db; margin-right: 10px; object-fit: cover;
+}
+.post-content img, .post-content video {
+    width: 100%; border-radius: 10px; margin-top: 8px;
+}
+.post-actions {
+    display: flex; align-items: center;
+    gap: 10px; margin-top: 10px;
+}
+.like-btn {
+    border: 2px solid #3498db; border-radius: 50%;
+    background: none; color: red; font-size: 22px;
+}
+.comment-section {
+    margin-top: 10px; border-top: 1px solid #3498db; padding-top: 5px;
+}
+.comment-section input {
+    width: 80%; border-radius: 10px; border: none;
+    padding: 8px; background: #0b1220; color: white;
+}
+.comment-section button {
+    background: #3498db; border: none; border-radius: 10px;
+    margin-left: 5px; padding: 8px 12px; color: white; font-weight: bold;
+}
+.comment {
+    margin-top: 5px; background: #0b1220;
+    padding: 5px; border-radius: 8px;
+}
+
+/* ------------------- NAV ------------------- */
+.bottom-nav {
+    display: flex; justify-content: space-around;
+    padding: 10px 0; background: #1b233a;
+    border-top: 1px solid #3498db;
+    border-radius: 15px 15px 0 0;
+}
+.bottom-nav button {
+    font-size: 26px; border: none;
+    background: none; color: white;
+}
+
+/* ------------------- PERFIL ------------------- */
+.perfil-page {
+    display: none; flex-direction: column; align-items: center; justify-content: center; height: 100vh;
+}
+.perfil-container {
+    background: #1b233a; padding: 25px; border-radius: 20px;
+    width: 90%; max-width: 400px; text-align: center;
+}
+.perfil-container img {
+    width: 120px; height: 120px; border-radius: 50%;
+    border: 3px solid #3498db; object-fit: cover;
+}
+.perfil-container h2 { margin: 10px 0 5px; }
+.perfil-container textarea {
+    width: 100%; height: 60px; border-radius: 10px;
+    border: 1px solid #3498db; background: #0b1220;
+    color: white; padding: 10px;
+}
+.perfil-botoes button {
+    background: none; border: 2px solid #3498db;
+    color: white; padding: 10px 20px; border-radius: 12px;
+    margin: 5px; font-weight: bold;
+}
+.hidden { display: none; }
+</style>
+</head>
+<body>
+<!-- Conteúdo abreviado para caber -->
+</body>
+</html>
